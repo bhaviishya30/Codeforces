@@ -40,8 +40,8 @@ Output: [[15,13,2,5],[14,3,4,1],[12,6,8,9],[16,7,10,11]]
 
 **Language:** Java  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 43.1 MB (beats 76.06%)  
-**Submitted:** 2026-12-06T09:06:21.866Z  
+**Memory:** 42.6 MB (beats 98.71%)  
+**Submitted:** 2026-12-09T09:17:39.882Z  
 
 ```java
 class Solution {
