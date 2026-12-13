@@ -56,9 +56,9 @@ Java
 ## Solution
 
 **Language:** Java  
-**Runtime:** 4 ms (beats 56.00%)  
-**Memory:** 43 MB (beats 18.05%)  
-**Submitted:** 2026-12-13T17:47:27.124Z  
+**Runtime:** 0 ms  
+**Memory:** 41.9 MB  
+**Submitted:** 2026-12-13T17:48:11.033Z  
 
 ```java
 class Solution {
@@ -66,14 +66,14 @@ class Solution {
         Stack<Character> st = new Stack<>();
         for(int i=0;i<s.length();i++){
             char ch=s.charAt(i);
+            if(st.isEmpty()){
+                    return false;
+                }
 
             if(ch=='(' || ch=='{' || ch=='['){
                 st.push(ch);
             }
             else{
-                if(st.isEmpty()){
-                    return false;
-                }
 
                 char top=st.pop();
                 if(ch==')' && top!='(' || ch=='}'&&top!='{' || ch==']' && top!='['){
